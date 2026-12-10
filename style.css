@@ -1,0 +1,20 @@
+/* p {
+    border-width: 30px;
+    border-color: black;
+    background-color: rgb(251, 192, 202);
+    margin: 30px;
+} */
+
+#breeds div{
+    background-color: rgba(244, 199, 207, 0.5);
+    padding: 5 px;
+}
+
+body{
+    background-image: url("pink-cat.avif");
+    background-attachment: fixed; 
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-position: center;  
+    margin: 0;
+}
